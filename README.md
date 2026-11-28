@@ -18,6 +18,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 API, BDD and UI tests **in C#**. They run against a meeting-room booking app of our own: an ASP.NET Core minimal
 API with RFC 7807 ProblemDetails and one embedded page.
 
+## At a glance
+
 | | |
 | --- | --- |
 | **System under test** | own booking app (`src/BookingApp`): rooms, bookings with opening hours, a 15-minute grid, capacity and overlap rules |
